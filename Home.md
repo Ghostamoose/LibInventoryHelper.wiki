@@ -16,3 +16,4 @@ After that, you can explore the available functions below.
 * [[GetBagAndSlotFromItemGUID]]
 * [[GetBagAndSlotFromItemID]]
 * [[HasRoomForItemByID]]
+* [[HasRoomForItemByGUID]]
