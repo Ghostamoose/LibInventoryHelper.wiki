@@ -12,12 +12,11 @@ end
 ```
 
 #### Returns:
-* `ownedItems`: A table containing sub tables consisting of the item's ID, and [ItemLocation](https://wowpedia.fandom.com/wiki/ItemLocationMixin).
+* `ownedItems`: A table keyed by the item's ID pointing to the item's [ItemLocation](https://wowpedia.fandom.com/wiki/ItemLocationMixin).
 ```lua
 ownedItems = {
-    {
-        id = 17,
-        location = ItemLocation
-    }
+    [17] = ItemLocation,
 }
 ```
+
+(yes I know keying by the ItemID is incredibly cursed)
