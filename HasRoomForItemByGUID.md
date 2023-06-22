@@ -1,4 +1,4 @@
-Returns true if the player has enough room for the item with the given GUIDID, otherwise false. Takes into account profession-specific bags, and existing item stacks when checking. Essentially a wrapper around [[HasRoomForItemByID]]
+Returns true if the player has enough room for the item with the given GUIDID, otherwise false. Takes into account profession-specific bags, and existing item stacks when checking. Essentially a wrapper around [[HasRoomForItemByID]].
 
 ## Usage
 ```lua
