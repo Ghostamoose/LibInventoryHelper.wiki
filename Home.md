@@ -5,7 +5,7 @@ First, grab the library with LibStub.
 local LibInventoryHelper = LibStub:GetLibrary("LibInventoryHelper");
 ```
 
-After that, you can explore the available functions below!
+After that, you can explore the available functions below.
 
 ## Functions
 
