@@ -12,7 +12,7 @@ After that, you can explore the available functions below.
 * [[IsItemIDInBag]]
 * [[IsItemIDInInventory]]
 * [[GetItemLocationFromItemID]]
-* [[FilterOwnedItemsByItemID]] (this is really slow but im working on it)
+* [[FilterOwnedItemsByItemID]]
 * [[GetBagAndSlotFromItemGUID]]
 * [[GetBagAndSlotFromItemID]]
 * [[HasRoomForItemByID]]
